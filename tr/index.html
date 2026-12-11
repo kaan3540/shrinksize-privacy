@@ -48,6 +48,7 @@
     <li><strong>Ne okur.</strong> Her öğe için: tarih, boyut, tür (video, ekran görüntüsü, Live Photo, seri çekim), süre, çözünürlük, favori olup olmadığı ve hangi albümlerde olduğu.</li>
     <li><strong>iPhone’unda analiz.</strong> Kopya, benzer ve bulanık fotoğrafları bulmak için uygulama, Apple’ın Vision çerçevesiyle fotoğrafların küçük sürümlerine bakar. Kendi depolama alanında yalnız sayıları tutar (bir parmak izi, bir netlik puanı, yüz olup olmadığı). Fotoğraftakinin kim olduğunu belirlemez. Bu sonuçlar iPhone’undan çıkmaz.</li>
     <li><strong>Ne kaydeder.</strong> Küçültmeyi seçtiğin videonun daha küçük sürümü (iOS izin verdiği ölçüde tarih, konum, favori ve albümler korunur), bir Live Photo’dan üretilen sabit görüntü ve dışa aktardığın sıkıştırılmış videolar. Bunun için “arşive ekle” izni kullanılır.</li>
+    <li><strong>Fotoğraf sıkıştırma.</strong> Düzenlenmiş fotoğraflar ve Portre fotoğraflar olduğu gibi bırakılır; düzenlemelerin ve derinlik efektlerin kaybolmaz.</li>
     <li><strong>Ne siler.</strong> Yalnız uygulamada onayladığın, sonra iOS isteminde bir kez daha onayladığın öğeleri. Bunlar Fotoğraflar’daki Son Silinenler’e taşınır. Uygulama o albümü göremez, geri getiremez, boşaltamaz. Geri almak için Fotoğraflar’ı, sonra Son Silinenler’i aç. Albüm boşaltılınca ya da yaklaşık 30 gün sonra yer geri gelir.</li>
     <li><strong>Korunan öğeler.</strong> İnsan içeren fotoğraflar ve favoriler silmeden önce işaretlenir; albümleri önerilerin dışında tutabilirsin. Bu seçimler iPhone’unda saklanır.</li>
     <li><strong>Temizlik kaydı.</strong> Uygulamanın neyi kaldırdığının iPhone’undaki listesi (öğe kimlikleri, tarihler, boyutlar); ne olduğunu ve ne kadar yer kazandığını gösterebilmek için.</li>
@@ -60,7 +61,8 @@
   <p>Uygulama kişi erişimini yalnız kişi temizliğini açtığında ister. Tüm kişilerini karşılaştırmak için tam erişim gerekir; sistemin kişi seçicisi bunu yapamaz.</p>
   <ul>
     <li>Kopyalar iPhone’unda bulunur. Kişi verisi yüklenmez, paylaşılmaz, başka bir şeyle birleştirilmez ve başka amaçla kullanılmaz. Uygulama bir kişi veri tabanı oluşturmaz.</li>
-    <li><strong>Her birleştirmeden önce</strong> uygulama, değiştireceği kişilerin yedeğini (.vcf dosyası) iPhone’undaki özel alanına kaydeder. Bir yedekten uygulamanın içinden geri yükleyebilirsin. Yedek dosyaları, uygulamayı silene dek uygulamanın özel alanında kalır; uygulamadaki liste en son 30 yedeği gösterir.</li>
+    <li><strong>Her birleştirmeden önce</strong> uygulama, değiştireceği kişilerin yedeğini (.vcf dosyası) iPhone’undaki özel alanına kaydeder. Bir yedekten uygulamanın içinden geri yükleyebilirsin. Yedek dosyaları, Ayarlar › Kişi ve takvim yedekleri’nden silene ya da uygulamayı silene dek uygulamanın özel alanında kalır.</li>
+    <li><strong>Kişi notları.</strong> iOS, uygulamaların kişi notlarını okumasına izin vermez; bu yüzden yedeklerde not yoktur. Kopyalar birleştirilirken tuttuğun kişinin notu kalır, ama silinen kopya kişilerin notları kalıcı olarak kaybolur. Geri Al, silinen kişileri notları olmadan geri getirir. Her birleştirmeden önce uygulama seni uyarır ve silinecek kişileri listeler.</li>
     <li>Bir yedek dosyasını başka yere yalnız iOS paylaşım menüsüyle ve yalnız sen istersen gönderebilirsin.</li>
     <li>“Ayrı kalsın” dediğin çiftler iPhone’unda hatırlanır.</li>
   </ul>
@@ -68,7 +70,7 @@
   <p>Uygulama takvim erişimini yalnız takvim temizliğini açtığında ister. Etkinlikleri okuyup kaldırmak için tam erişim gerekir.</p>
   <ul>
     <li>Tekrarlamayan geçmiş etkinlikleri listeler. Hangilerinin kaldırılacağını sen seçersin.</li>
-    <li><strong>Bir şey kaldırılmadan önce</strong> uygulama, seçilen etkinliklerin yedeğini (.ics dosyası) iPhone’undaki özel alanına kaydeder. Yedek yazılamazsa hiçbir şey kaldırılmaz. Dosya, uygulamayı silene dek uygulamanın özel alanında kalır.</li>
+    <li><strong>Bir şey kaldırılmadan önce</strong> uygulama, seçilen etkinliklerin yedeğini (.ics dosyası) iPhone’undaki özel alanına kaydeder. Yedek yazılamazsa hiçbir şey kaldırılmaz. Dosya, Ayarlar › Kişi ve takvim yedekleri’nden silene ya da uygulamayı silene dek uygulamanın özel alanında kalır.</li>
     <li>Takvim verisi yüklenmez ve paylaşılmaz.</li>
   </ul>
   <h2>Özel Kasa ve Face ID</h2>
@@ -79,12 +81,13 @@
     <li>Kasadaki öğeler başka hiçbir yerde olmayabileceğinden Kasa iPhone yedeklerine dahildir (“Verin nereye gidebilir” başlığına bak).</li>
   </ul>
   <h2>Bildirimler</h2>
-  <p>Bildirimler isteğe bağlıdır; uygulama onlarsız da çalışır. Bütün bildirimler iPhone’unda oluşturulur; uygulamanın bir bildirim sunucusu yoktur. Şunlar için kullanılır: biten ya da duraklayan uzun sıkıştırma, Gece Küçültme sonucu, isteğe bağlı haftalık özet ve deneme başlatırsan deneme bitmeden bir gün önce hatırlatma. Uygulama reklam amaçlı bildirim göndermez.</p>
+  <p>Bildirimler isteğe bağlıdır; uygulama onlarsız da çalışır. Bütün bildirimler iPhone’unda oluşturulur; uygulamanın bir bildirim sunucusu yoktur. Şunlar için kullanılır: biten ya da duraklayan uzun sıkıştırma, Gece Küçültme sonucu, isteğe bağlı haftalık özet deneme başlatırsan deneme bitmeden bir gün önce hatırlatma ve öğe sildiğin günün ertesinde, bunları Son Silinenler’den hâlâ geri alabileceğini hatırlatan bildirim. Uygulama reklam amaçlı bildirim göndermez.</p>
   <h2>Arka plan çalışması</h2>
   <ul>
     <li><strong>Arka planda sıkıştırma.</strong> Sıkıştırma sürerken uygulamadan çıkarsan iOS bir süre devam etmesine izin verir.</li>
     <li><strong>Gece Küçültme (isteğe bağlı, Pro).</strong> Açtığında iOS, iPhone şarjdayken, genellikle geceleri uygulamayı çalıştırır. Uygulama büyük videoların daha küçük kopyalarını hazırlar ve sabah asılların değiştirilmesini onaylayana dek kendi özel alanında tutar. Onayın olmadan hiçbir şey değiştirilmez. Bu geçici kopyalar yedeklere dahil edilmez.</li>
     <li><strong>Haftalık özet (isteğe bağlı).</strong> iOS, haftada bir kez uygulamayı uyandırır; arşivini yerelde ölçer ve bir bildirim planlar.</li>
+    <li><strong>Acil yer ve Gece Küçültme.</strong> İkisi de tamamen iPhone’unda çalışır. Ölçtükleri süre ve boyutlar yalnız uygulamanın iPhone’undaki alanında saklanır; uygulama bu verilerin hiçbirini hiçbir yere göndermez.</li>
     <li>Bunların hiçbiri sunucu kullanmaz. Her birini uygulamanın Ayarlar’ından ya da iOS Ayarlar’dan kapatabilirsin.</li>
   </ul>
   <h2>Widget’lar, Denetim Merkezi, Siri ve Kestirmeler</h2>
